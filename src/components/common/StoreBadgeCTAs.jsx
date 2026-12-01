@@ -13,15 +13,15 @@ export default function StoreBadgeCTAs({
 }) {
   const heightClass =
     size === 'sm'
-      ? 'h-10 sm:h-11'
+      ? 'h-11 sm:h-12'
       : size === 'lg'
-        ? 'h-12 sm:h-14'
-        : 'h-11 sm:h-12';
+        ? 'h-[52px] sm:h-14'
+        : 'h-12 sm:h-[52px]';
 
-  const cardSurface =
+  const ringClass =
     surface === 'light'
-      ? 'bg-slate-950 border-slate-800/80 hover:border-[#019934]'
-      : 'bg-black/75 border-white/20 hover:border-[#8CFA92]';
+      ? 'ring-1 ring-slate-900/15 hover:ring-[#019934] shadow-md'
+      : 'ring-1 ring-white/25 hover:ring-[#8CFA92] shadow-[0_10px_28px_-6px_rgba(0,0,0,0.55)]';
 
   const stores = [
     {
@@ -39,21 +39,21 @@ export default function StoreBadgeCTAs({
   ];
 
   return (
-    <div className={`flex flex-wrap items-center gap-3.5 ${className}`}>
+    <div className={`flex flex-wrap items-center gap-4 pt-2 ${className}`}>
       {stores.map((store) => (
         <button
           key={store.id}
           type="button"
           onClick={() => onSelectStore?.(store.id)}
           title={`${store.name} — Coming Soon`}
-          className={`group relative inline-flex items-center justify-center rounded-xl border px-1.5 py-1 shadow-md transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-[#33CC33] ${cardSurface}`}
+          className={`group relative inline-flex items-center justify-center rounded-xl bg-transparent p-0 transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-[#33CC33] ${ringClass}`}
         >
           <img
             src={store.img}
             alt={store.alt}
-            className={`${heightClass} w-auto rounded-lg object-contain select-none`}
+            className={`${heightClass} w-auto rounded-xl object-contain select-none`}
           />
-          <span className="absolute -top-2.5 -right-2 rounded-full bg-[#8CFA92] px-2 py-0.5 text-[9px] font-extrabold uppercase tracking-wider text-[#002106] shadow-sm ring-2 ring-[#002106] group-hover:bg-white transition-colors">
+          <span className="absolute -top-3 right-1.5 rounded-full bg-[#8CFA92] px-2.5 py-0.5 text-[9px] font-extrabold uppercase tracking-wider text-[#002106] shadow-sm ring-2 ring-[#002106] group-hover:bg-white transition-colors">
             Coming Soon
           </span>
         </button>
