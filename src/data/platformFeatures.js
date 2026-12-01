@@ -8,7 +8,7 @@ export const RIDER_FEATURES = [
   },
   {
     id: 'multi-tier',
-    title: '5 Tailored Vehicle & Delivery Categories',
+    title: '5 Vehicle & Delivery Categories',
     description:
       'Choose effortlessly between Standard everyday sedans, Premium comfort, VVIP executive cars, nimble Bikes, and on-demand Package Delivery.',
     tag: 'Choice',
@@ -22,7 +22,7 @@ export const RIDER_FEATURES = [
   },
   {
     id: 'gazetteer',
-    title: 'Local Landmark & Gazetteer Precision',
+    title: 'Landmark & Gazetteer Precision',
     description:
       'Powered by Mapbox, Geoapify, OpenStreetMap, and our curated 2,025+ place Benue Gazetteer so drivers find exact markets, junctions, and estates.',
     tag: 'Smart Maps',
