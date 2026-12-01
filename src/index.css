@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #fbf9f8;
+    color: #1b1c1c;
+  }
+
+  /* Custom subtle scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f5f3f3;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #becab9;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #019934;
+  }
+}
+
+/* Legal document clean readable prose styling */
+.legal-prose h2 {
+  @apply text-xl sm:text-2xl font-bold text-slate-900 mt-8 mb-3 scroll-mt-24 tracking-tight;
+}
+
+.legal-prose h3 {
+  @apply text-base sm:text-lg font-bold text-slate-800 mt-6 mb-2 scroll-mt-24;
+}
+
+.legal-prose p {
+  @apply text-slate-600 leading-relaxed mb-4 text-[15px];
+}
+
+.legal-prose ul,
+.legal-prose ol {
+  @apply pl-5 space-y-2 mb-5 text-slate-600 text-[15px];
+}
+
+.legal-prose ul {
+  @apply list-disc;
+}
+
+.legal-prose ol {
+  @apply list-decimal;
+}
+
+.legal-prose strong {
+  @apply font-semibold text-slate-900;
+}
+
+.legal-prose a {
+  @apply text-[#006B23] font-medium underline decoration-[#019934]/40 hover:decoration-[#019934];
+}
