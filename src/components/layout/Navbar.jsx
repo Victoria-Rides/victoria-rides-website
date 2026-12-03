@@ -25,17 +25,17 @@ export default function Navbar({ onOpenDownload }) {
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white p-1.5 shadow-sm ring-1 ring-[#019934]/20 group-hover:ring-[#019934]/50 transition-all">
               <img
                 src={tLogo}
-                alt="Victoria Rides VT logo"
+                alt="VT Rides logo"
                 className="h-full w-full object-contain"
               />
             </div>
             <div>
               <span className="block text-base sm:text-lg font-extrabold tracking-tight text-slate-900 leading-none">
-                Victoria Rides
+                VT Rides
               </span>
               <span className="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold text-[#006B23] mt-0.5">
                 <ShieldCheck className="h-3 w-3 text-[#019934]" />
-                VT Rides Mobility Platform
+                VT Rides Hailing Platform
               </span>
             </div>
           </Link>

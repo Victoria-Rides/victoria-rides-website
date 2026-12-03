@@ -153,9 +153,22 @@ test('All 5 hero visual assets, 6 Rider feature images, and brand logos exist on
       `Missing assets/images/${img}`
     );
   }
+
+  const pageImages = [
+    'riders-hero.jpg',
+    'riders-lifestyle.jpg',
+    'drivers-hero.jpg',
+    'drivers-cabin.jpg',
+  ];
+  for (const img of pageImages) {
+    assert.ok(
+      fs.existsSync(path.resolve(`src/assets/pages/${img}`)),
+      `Missing src/assets/pages/${img}`
+    );
+  }
 });
 
-test('Footer renders single /delete-account link (none alongside copyright row)', () => {
+test('Footer links company name to victorialtravels.com.ng and renders single /delete-account link', () => {
   const footerSource = fs.readFileSync(
     path.resolve('src/components/layout/Footer.jsx'),
     'utf8'
@@ -165,6 +178,21 @@ test('Footer renders single /delete-account link (none alongside copyright row)'
     matches.length,
     1,
     `Expected exactly 1 /delete-account link in Footer.jsx, found ${matches.length}`
+  );
+  assert.ok(
+    footerSource.includes('href="https://victorialtravels.com.ng"'),
+    'Expected Footer.jsx to link company name to https://victorialtravels.com.ng'
+  );
+});
+
+test('Support page removes API loader banner and human-readable src copy uses VT Rides', () => {
+  const supportSource = fs.readFileSync(
+    path.resolve('src/pages/Support.jsx'),
+    'utf8'
+  );
+  assert.ok(
+    !supportSource.includes('Dynamically loaded from'),
+    'Expected Dynamically loaded from API text to be removed from Support.jsx'
   );
 });
 

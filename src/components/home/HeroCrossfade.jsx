@@ -46,7 +46,7 @@ export default function HeroCrossfade({ onOpenDownload }) {
 
   return (
     <section
-      aria-label="Victoria Rides showcase"
+      aria-label="VT Rides showcase"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       className="relative min-h-[88vh] w-full overflow-hidden bg-slate-950 flex items-center"
@@ -107,7 +107,7 @@ export default function HeroCrossfade({ onOpenDownload }) {
             </h1>
 
             <p className="text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
-              Victoria Rides connects passengers across Nigerian cities with
+              VT Rides connects passengers across Nigerian cities with
               KYC-verified Captains, instant parcel delivery, upfront backend
               Naira fares, and seamless Paystack wallet payments.
             </p>
@@ -143,7 +143,7 @@ export default function HeroCrossfade({ onOpenDownload }) {
               />
               <span className="inline-flex items-center gap-1.5 text-slate-300">
                 <ShieldCheck className="h-4 w-4 text-[#33CC33]" />
-                <span>24/7 Victoria Shield™ Active</span>
+                <span>24/7 VT Rides Shield™ Active</span>
               </span>
             </div>
           </div>

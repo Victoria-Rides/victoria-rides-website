@@ -12,8 +12,8 @@ export const RIDER_TERMS_DOC = {
       id: 'scope',
       heading: '1. Contractual Relationship & Acceptance',
       paragraphs: [
-        'These Rider Terms of Use ("Terms") govern your access to and use of the Victoria Rides (VT Rides) passenger mobile application and web services operated by Victoria Travels Bus Company Nigeria Limited ("Victoria Rides", "we", "our", or "us"). By creating an account, accepting our in-app legal consent gate, or requesting a ride or delivery, you agree to be bound by these Terms.',
-        'Victoria Rides provides a technology platform connecting riders with independent, KYC-verified Drivers ("Captains") offering urban mobility and express parcel delivery across Nigeria. Victoria Rides itself is not a common carrier; transportation services are fulfilled by participating licensed Captains.',
+        'These Rider Terms of Use ("Terms") govern your access to and use of the VT Rides passenger mobile application and web services operated by Victoria Travels Bus Company Nigeria Limited ("VT Rides", "we", "our", or "us"). By creating an account, accepting our in-app legal consent gate, or requesting a ride or delivery, you agree to be bound by these Terms.',
+        'VT Rides provides a technology platform connecting riders with independent, KYC-verified Drivers ("Captains") offering urban mobility and express parcel delivery across Nigeria. VT Rides itself is not a common carrier; transportation services are fulfilled by participating licensed Captains.',
       ],
     },
     {
@@ -36,18 +36,18 @@ export const RIDER_TERMS_DOC = {
       ],
       bullets: [
         'Intermediate Stopovers: Adding stopovers includes a per-stop fee displayed in your upfront estimate. Captains confirm arrival at each waypoint, triggering a free waiting threshold shown on screen before excess waiting time or cancellation applies.',
-        'Two-Step Early Drop-Off: If you need to end an active trip prior to your destination, selecting "Request Early Drop-off" generates a recalculated fare from the Victoria Rides server. Your trip ends early only after you confirm the updated fare and the Captain pulls over safely.',
+        'Two-Step Early Drop-Off: If you need to end an active trip prior to your destination, selecting "Request Early Drop-off" generates a recalculated fare from the VT Rides server. Your trip ends early only after you confirm the updated fare and the Captain pulls over safely.',
       ],
     },
     {
       id: 'fares-payments',
       heading: '4. Backend-Verified Fares, Wallet & Payments',
       paragraphs: [
-        'All estimated and final trip fares are computed strictly by the Victoria Rides backend pricing engine in Nigerian Naira (NGN) based on route distance, estimated duration, active fuel pricing, vehicle category (Standard, Premium, VVIP, Bike, or Delivery Service), stopovers, and applicable wait fees.',
+        'All estimated and final trip fares are computed strictly by the VT Rides backend pricing engine in Nigerian Naira (NGN) based on route distance, estimated duration, active fuel pricing, vehicle category (Standard, Premium, VVIP, Bike, or Delivery Service), stopovers, and applicable wait fees.',
       ],
       bullets: [
-        'Accepted Payment Channels: Cash, Victoria Wallet balance, Debit/Credit Card, and Bank Transfer.',
-        'Wallet Top-Ups: Adding funds to your Victoria Wallet is processed securely through Paystack and verified against our server before crediting your ledger.',
+        'Accepted Payment Channels: Cash, VT Rides Wallet balance, Debit/Credit Card, and Bank Transfer.',
+        'Wallet Top-Ups: Adding funds to your VT Rides Wallet is processed securely through Paystack and verified against our server before crediting your ledger.',
         'Payment Settlement & Active Trip Recovery: Rides enter a payment confirmation state (`PAYMENT_PENDING`) upon arrival until digital or cash settlement is verified. Unpaid balances may temporarily restrict new ride requests.',
       ],
     },
@@ -63,7 +63,7 @@ export const RIDER_TERMS_DOC = {
       id: 'liability',
       heading: '6. Disclaimers, Liability & Governing Law',
       paragraphs: [
-        'To the fullest extent permitted by the laws of the Federal Republic of Nigeria, Victoria Rides provides the platform "as is" without guarantee of uninterrupted availability due to cellular networks or GPS signal variance. Disputes arising under these Terms are governed by the laws of the Federal Republic of Nigeria, with primary administrative offices in Makurdi, Benue State.',
+        'To the fullest extent permitted by the laws of the Federal Republic of Nigeria, VT Rides provides the platform "as is" without guarantee of uninterrupted availability due to cellular networks or GPS signal variance. Disputes arising under these Terms are governed by the laws of the Federal Republic of Nigeria, with primary administrative offices in Makurdi, Benue State.',
       ],
     },
   ],
@@ -83,14 +83,14 @@ export const DRIVER_TERMS_DOC = {
       id: 'relationship',
       heading: '1. Independent Captain Relationship',
       paragraphs: [
-        'These Driver Partner Terms & Conditions ("Captain Terms") govern your access to the Victoria Rides Driver mobile application operated by Victoria Travels Bus Company Nigeria Limited. Approved Captains operate as independent transportation or delivery providers choosing when to toggle Online/Offline (`online-status`). Nothing herein creates an employment, agency, or joint-venture relationship.',
+        'These Driver Partner Terms & Conditions ("Captain Terms") govern your access to the VT Rides Driver mobile application operated by Victoria Travels Bus Company Nigeria Limited. Approved Captains operate as independent transportation or delivery providers choosing when to toggle Online/Offline (`online-status`). Nothing herein creates an employment, agency, or joint-venture relationship.',
       ],
     },
     {
       id: 'kyc-verification',
       heading: '2. Mandatory KYC, Face Screening & Vehicle Registration',
       paragraphs: [
-        'To maintain rider trust, Captains may not accept dispatch requests until completing full digital onboarding and receiving `APPROVED` status from the Victoria Rides Compliance Team (typical review window: 24–48 business hours).',
+        'To maintain rider trust, Captains may not accept dispatch requests until completing full digital onboarding and receiving `APPROVED` status from the VT Rides Compliance Team (typical review window: 24–48 business hours).',
       ],
       bullets: [
         'Profile Selfie Validation: Your Captain photo is verified on-device via Google ML Kit Face Detection to ensure a single, clear portrait matching your identity documents.',
@@ -103,7 +103,7 @@ export const DRIVER_TERMS_DOC = {
       id: 'operations-gps',
       heading: '3. Dispatch Operations & Background Location Usage',
       paragraphs: [
-        'When you toggle Online in the Driver app, a persistent foreground notification ("Victoria Rides — Tracking your location") operates alongside foreground and background GPS telemetry (`ACCESS_FINE_LOCATION` and `ACCESS_BACKGROUND_LOCATION`) so nearby riders can match accurately and active routes update continuously even if your navigation screen is minimized.',
+        'When you toggle Online in the Driver app, a persistent foreground notification ("VT Rides — Tracking your location") operates alongside foreground and background GPS telemetry (`ACCESS_FINE_LOCATION` and `ACCESS_BACKGROUND_LOCATION`) so nearby riders can match accurately and active routes update continuously even if your navigation screen is minimized.',
       ],
       bullets: [
         'Trip Integrity: Captains must follow agreed routes or rider-approved stopovers, trigger Arrive/Start/Complete transitions honestly at real locations, and confirm cash receipts promptly via the settlement flow.',
@@ -142,7 +142,7 @@ export const PACKAGE_DELIVERY_TERMS_DOC = {
       id: 'delivery-service',
       heading: '1. Scope of Delivery Service',
       paragraphs: [
-        'When selecting the `DELIVERY_SERVICE` category inside Victoria Rides, you request an approved courier Captain (by motorcycle or enclosed delivery vehicle) to transport lawful sealed packages from a designated pickup address to a named drop-off recipient within our supported service zones.',
+        'When selecting the `DELIVERY_SERVICE` category inside VT Rides, you request an approved courier Captain (by motorcycle or enclosed delivery vehicle) to transport lawful sealed packages from a designated pickup address to a named drop-off recipient within our supported service zones.',
       ],
     },
     {
@@ -175,7 +175,7 @@ export const PACKAGE_DELIVERY_TERMS_DOC = {
       id: 'handoff-verification',
       heading: '4. Sender & Recipient Hand-Off Verification',
       paragraphs: [
-        'You must provide accurate recipient phone details and ensure an authorized person is available at the drop-off pin to receive the parcel. Captains track arrival and drop-off coordinates on the Victoria Rides platform and may confirm recipient identity or record delivery confirmation before completing the trip.',
+        'You must provide accurate recipient phone details and ensure an authorized person is available at the drop-off pin to receive the parcel. Captains track arrival and drop-off coordinates on the VT Rides platform and may confirm recipient identity or record delivery confirmation before completing the trip.',
         'If a recipient is unreachable after the complimentary wait threshold, the Captain will contact Support or coordinate a return trip at the applicable return fare.',
       ],
     },
@@ -183,7 +183,7 @@ export const PACKAGE_DELIVERY_TERMS_DOC = {
       id: 'liability-claims',
       heading: '5. Inspection, Risk & Liability Cap',
       paragraphs: [
-        'Because Victoria Rides acts as a dispatch marketplace, neither Victoria Rides nor the Captain is liable for internal concealed damage arising from inadequate sender packaging, natural spoilage of perishable food, or undeclared high-value electronics.',
+        'Because VT Rides acts as a dispatch marketplace, neither VT Rides nor the Captain is liable for internal concealed damage arising from inadequate sender packaging, natural spoilage of perishable food, or undeclared high-value electronics.',
         'For verified loss or physical transit damage proven to be directly caused during an active on-platform delivery, total platform compensation is capped at the lesser of the documented replacement cost or ₦50,000 per parcel, provided a formal report is submitted via the Support Hub within 24 hours of trip completion.',
       ],
     },

@@ -22,13 +22,13 @@ export default function Safety({ supportInfo }) {
           <div className="max-w-3xl space-y-5">
             <span className="inline-flex items-center gap-2 rounded-full bg-[#33CC33]/15 border border-[#33CC33]/30 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-[#8CFA92]">
               <ShieldCheck className="h-3.5 w-3.5" />
-              Victoria Shield™ Safety Center
+              VT Rides Shield™ Safety Center
             </span>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
               Verified people, protected accounts, 24/7 response.
             </h1>
             <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
-              Security at Victoria Rides spans physical captain vetting, active
+              Security at VT Rides spans physical captain vetting, active
               trip telemetry &amp; emergency escalation, and modern account
               protections including TOTP Two-Factor Authentication.
             </p>
@@ -132,7 +132,7 @@ export default function Safety({ supportInfo }) {
                 24/7 Dispatch Assistance
               </h2>
               <p className="text-sm text-slate-300 leading-relaxed mb-6">
-                Emergency contacts are retrieved live from the Victoria Rides
+                Emergency contacts are retrieved live from the VT Rides
                 backend directory (`GET /api/v1/support`) and mirrored inside
                 active rides.
               </p>
@@ -155,7 +155,7 @@ export default function Safety({ supportInfo }) {
                   href={`tel:${supportInfo.supportPhone}`}
                   className="flex items-center justify-between rounded-2xl bg-[#019934] px-4 py-3.5 hover:bg-[#33CC33] hover:text-[#002106] transition-colors"
                 >
-                  <span className="font-bold text-sm">Victoria Support Desk</span>
+                  <span className="font-bold text-sm">VT Rides Support Desk</span>
                   <span className="text-sm font-extrabold">
                     {formatPhoneDisplay(supportInfo.supportPhone)}
                   </span>

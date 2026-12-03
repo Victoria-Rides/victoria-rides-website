@@ -36,13 +36,13 @@ export default function AppDownloadCTA({ onOpenDownload }) {
               </div>
 
               <h2 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-extrabold tracking-tight leading-[1.12]">
-                Get Victoria Rides on{' '}
+                Get VT Rides on{' '}
                 <span className="text-[#8CFA92]">Google Play</span> &amp; the App Store.
               </h2>
 
               <p className="text-sm sm:text-base text-emerald-50/90 leading-relaxed">
                 Both of our native mobile applications — <strong>VT Rides</strong> for
-                passengers and <strong>Victoria Rides Driver</strong> for verified
+                passengers and <strong>VT Rides Driver</strong> for verified
                 Captains — are completing final pre-launch store verification for
                 Android and iOS. Once live on the <strong>Google Play Store</strong> and{' '}
                 <strong>Apple App Store</strong>, riders and fleet partners can install
@@ -136,15 +136,15 @@ export default function AppDownloadCTA({ onOpenDownload }) {
                   alt="VT Rides Rider mobile app screen showing live driver arrival and full trip tracking in Makurdi"
                   badge="VT Rides · Rider App"
                   title="Live Driver Arrival"
-                  subtitle="Upfront Naira fares, live Captain tracking & Victoria Shield™."
+                  subtitle="Upfront Naira fares, live Captain tracking & VT Rides Shield™."
                   screenBg="bg-slate-900"
                   className="sm:-rotate-2 sm:-translate-y-2 transition-transform duration-300 hover:rotate-0"
                 />
 
                 <PhoneFrame
                   src={driverScreen1}
-                  alt="Victoria Rides Driver mobile app launch screen"
-                  badge="Victoria Rides · Driver App"
+                  alt="VT Rides Driver mobile app launch screen"
+                  badge="VT Rides · Driver App"
                   title="Built for Captains"
                   subtitle="5-document KYC onboarding, dispatch alerts & direct bank payouts."
                   screenBg="bg-[#002106]"

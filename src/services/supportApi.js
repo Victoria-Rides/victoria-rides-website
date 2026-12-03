@@ -373,7 +373,7 @@ export async function submitSupportInquiry(form, directory) {
     }
   }
 
-  const emailSubject = `[Victoria Rides ${form.role}] ${form.topic} (${referenceId})`;
+  const emailSubject = `[VT Rides ${form.role}] ${form.topic} (${referenceId})`;
   const emailBody = [
     `Reference ID: ${referenceId}`,
     `Name: ${payload.name}`,

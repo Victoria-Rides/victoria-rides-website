@@ -13,7 +13,7 @@ export const FAQ_ITEMS = [
     category: 'Riders',
     question: 'How do I book a ride or reserve one ahead of time?',
     answer:
-      'Open the Victoria Rides (VT Rides) app, confirm your auto-detected GPS or Benue Gazetteer pickup location, and tap "Where to?" to book an instant Daily Ride. To schedule a trip up to 30 days ahead, tap "Reserve" on your home dashboard.',
+      'Open the VT Rides app, confirm your auto-detected GPS or Benue Gazetteer pickup location, and tap "Where to?" to book an instant Daily Ride. To schedule a trip up to 30 days ahead, tap "Reserve" on your home dashboard.',
   },
   {
     id: 'r2',
@@ -27,7 +27,7 @@ export const FAQ_ITEMS = [
     category: 'Riders',
     question: 'What if I need to end my ride earlier than planned?',
     answer:
-      'During an active trip, tap "Request Early Drop-off" inside the in-progress ride screen. Victoria Rides recalculates your fare based on distance traveled and asks you to confirm before instructing your driver to pull over safely.',
+      'During an active trip, tap "Request Early Drop-off" inside the in-progress ride screen. VT Rides recalculates your fare based on distance traveled and asks you to confirm before instructing your driver to pull over safely.',
   },
   {
     id: 'r4',
@@ -39,7 +39,7 @@ export const FAQ_ITEMS = [
   {
     id: 'd1',
     category: 'Drivers',
-    question: 'What documents are required to become a Victoria Rides Captain?',
+    question: 'What documents are required to become a VT Rides Captain?',
     answer:
       'You need 5 documents in JPEG, PNG, or PDF format (up to 2MB each): valid Driver’s License, NIN Slip / Identity Document, Proof of Address (utility bill or bank statement), Vehicle Registration, and active Vehicle Insurance, plus front and back photos of your vehicle and background-check consent.',
   },
@@ -60,9 +60,9 @@ export const FAQ_ITEMS = [
   {
     id: 'p1',
     category: 'Payments & Wallet',
-    question: 'What payment methods are accepted on Victoria Rides?',
+    question: 'What payment methods are accepted on VT Rides?',
     answer:
-      'Riders can pay with Cash, their in-app Victoria Wallet, Debit Card, or Bank Transfer. Wallet top-ups are processed securely through Paystack and verified against the Victoria Rides backend.',
+      'Riders can pay with Cash, their in-app VT Rides Wallet, Debit Card, or Bank Transfer. Wallet top-ups are processed securely through Paystack and verified against the VT Rides backend.',
   },
   {
     id: 'p2',
@@ -76,7 +76,7 @@ export const FAQ_ITEMS = [
     category: 'Payments & Wallet',
     question: 'How are fares calculated and locked?',
     answer:
-      'Every fare is generated strictly by the Victoria Rides backend server based on route distance, duration, active fuel pricing, vehicle tier, and any added stopovers. Clients cannot tamper with fares.',
+      'Every fare is generated strictly by the VT Rides backend server based on route distance, duration, active fuel pricing, vehicle tier, and any added stopovers. Clients cannot tamper with fares.',
   },
   {
     id: 'k1',
@@ -97,7 +97,7 @@ export const FAQ_ITEMS = [
     category: 'Safety',
     question: 'What happens if I have an emergency during an active ride?',
     answer:
-      'Tap the Emergency or Customer Care shield icon on your active trip screen to access live local emergency numbers and Victoria Rides 24/7 customer support officers with one tap.',
+      'Tap the Emergency or Customer Care shield icon on your active trip screen to access live local emergency numbers and VT Rides 24/7 customer support officers with one tap.',
   },
   {
     id: 's2',

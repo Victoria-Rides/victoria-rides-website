@@ -1,6 +1,6 @@
-# Victoria Rides Web Portal
+# VT Rides Web Portal
 
-Informational, promotional, and Store/NDPR/GDPR compliance web portal for **Victoria Rides** (`VT Rides` & `Victoria Rides Driver`), operated by Victoria Travels Bus Company Nigeria Limited.
+Informational, promotional, and Store/NDPR/GDPR compliance web portal for **VT Rides** (`VT Rides` & `VT Rides Driver`), operated by Victoria Travels Bus Company Nigeria Limited.
 
 ## Development
 

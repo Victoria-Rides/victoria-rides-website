@@ -3,7 +3,7 @@ export const RIDER_FEATURES = [
     id: 'upfront-fares',
     title: 'Upfront Backend-Verified Fares',
     description:
-      'Every ride estimate is calculated directly by the Victoria Rides pricing engine before you confirm — no surprise meters or guesswork.',
+      'Every ride estimate is calculated directly by the VT Rides pricing engine before you confirm — no surprise meters or guesswork.',
     tag: 'Transparent Pricing',
   },
   {
@@ -31,12 +31,12 @@ export const RIDER_FEATURES = [
     id: 'wallet-paystack',
     title: 'Cash, Wallet, Card & Transfer',
     description:
-      'Ride your way. Fund your Victoria Wallet securely via Paystack, pay by debit card or bank transfer, or settle directly in cash.',
+      'Ride your way. Fund your VT Rides Wallet securely via Paystack, pay by debit card or bank transfer, or settle directly in cash.',
     tag: 'Payments',
   },
   {
     id: 'shield-security',
-    title: 'Victoria Shield™ & 2FA Protection',
+    title: 'VT Rides Shield™ & 2FA Protection',
     description:
       '24/7 emergency & customer care quick-dial inside active rides, crash trip recovery, TOTP two-factor authentication, and full account privacy controls.',
     tag: 'Safety First',
@@ -93,7 +93,7 @@ export const HOW_IT_WORKS_STEPS = [
     step: '01',
     title: 'Set Pickup & Pin Your Destination',
     description:
-      'Open Victoria Rides, confirm your GPS pickup (or tap Saved Places like Home, Work, or Market), and add up to two stopovers if needed.',
+      'Open VT Rides, confirm your GPS pickup (or tap Saved Places like Home, Work, or Market), and add up to two stopovers if needed.',
   },
   {
     step: '02',
@@ -105,7 +105,7 @@ export const HOW_IT_WORKS_STEPS = [
     step: '03',
     title: 'Track Your Vetted Captain Live',
     description:
-      'Watch your KYC-verified driver approach in real time on the map, chat inside the app, and ride with Victoria Shield™ emergency support one tap away.',
+      'Watch your KYC-verified driver approach in real time on the map, chat inside the app, and ride with VT Rides Shield™ emergency support one tap away.',
   },
 ];
 
@@ -123,7 +123,7 @@ export const SAFETY_PILLARS = [
   {
     title: 'In-Trip Emergency & Customer Care Toolkit',
     description:
-      'Active rides feature instant one-tap dials to national emergency lines and local Victoria Rides response desks, pulled dynamically from our safety directory.',
+      'Active rides feature instant one-tap dials to national emergency lines and local VT Rides response desks, pulled dynamically from our safety directory.',
   },
   {
     title: 'TOTP Two-Factor Auth & Privacy Control',

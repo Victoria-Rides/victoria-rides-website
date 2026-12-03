@@ -7,7 +7,7 @@ const MOBILE_LINKS = [
   { label: 'Home', to: '/' },
   { label: 'For Riders', to: '/riders', icon: Smartphone },
   { label: 'Drive & Earn', to: '/drivers', icon: Car },
-  { label: 'Safety & Victoria Shield™', to: '/safety', icon: ShieldCheck },
+  { label: 'Safety & VT Rides Shield™', to: '/safety', icon: ShieldCheck },
   { label: 'Support & Contact', to: '/support', icon: HelpCircle },
   { label: 'Legal Center', to: '/legal', icon: Scale },
 ];
@@ -36,10 +36,10 @@ export default function MobileMenu({ isOpen, onClose, onOpenDownload }) {
           >
             <div className="flex items-center justify-between px-5 py-4 border-b border-slate-100">
               <Link to="/" onClick={onClose} className="flex items-center gap-2.5">
-                <img src={tLogo} alt="Victoria Rides" className="h-9 w-9 object-contain" />
+                <img src={tLogo} alt="VT Rides" className="h-9 w-9 object-contain" />
                 <div>
                   <span className="block font-extrabold text-slate-900 leading-none">
-                    Victoria Rides
+                    VT Rides
                   </span>
                   <span className="text-[11px] font-semibold text-[#006B23]">
                     by Victoria Travels

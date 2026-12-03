@@ -63,7 +63,7 @@ export default function DualAppShowcase({ vehicleCategories = [], onOpenDownload
               Dual Mobile Ecosystem
             </span>
             <h2 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
-              Two purpose-built Flutter apps working in real time.
+              Two purpose-built mobile apps working in real time.
             </h2>
             <p className="mt-3 text-slate-600 leading-relaxed">
               Synchronized via Socket.IO dispatch, Paystack settlements, and
@@ -89,7 +89,7 @@ export default function DualAppShowcase({ vehicleCategories = [], onOpenDownload
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
-              Victoria Rider App
+              VT Rides Rider App
             </button>
             <button
               type="button"
@@ -102,7 +102,7 @@ export default function DualAppShowcase({ vehicleCategories = [], onOpenDownload
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
-              Victoria Driver App
+              VT Rides Driver App
             </button>
           </div>
         </div>

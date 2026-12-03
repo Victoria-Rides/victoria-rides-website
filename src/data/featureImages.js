@@ -28,6 +28,6 @@ export const RIDER_FEATURE_IMAGES = {
   },
   'shield-security': {
     src: safetyImg,
-    alt: '3D translucent emerald Victoria Shield security crest with 2FA padlock and SOS hotline icon',
+    alt: '3D translucent emerald VT Rides Shield security crest with 2FA padlock and SOS hotline icon',
   },
 };

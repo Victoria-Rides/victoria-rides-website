@@ -66,7 +66,7 @@ export default function LegalCenter({ supportInfo }) {
               </h1>
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
                 Complete terms, NDPA/GDPR privacy disclosures, parcel delivery
-                rules, and open-data mapping credits for Victoria Rides
+                rules, and open-data mapping credits for VT Rides
                 (Victoria Travels Bus Company Nigeria Limited).
               </p>
             </div>
@@ -75,7 +75,7 @@ export default function LegalCenter({ supportInfo }) {
       ) : (
         <div className="border-b border-slate-200 bg-white px-4 py-3 flex items-center justify-between">
           <span className="text-xs font-extrabold uppercase tracking-wider text-[#006B23]">
-            Victoria Rides Legal Center
+            VT Rides Legal Center
           </span>
           <span className="text-[11px] text-slate-500">WebView Mode</span>
         </div>

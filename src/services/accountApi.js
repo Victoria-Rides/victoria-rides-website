@@ -11,7 +11,7 @@
 import { API_BASE_URL } from './supportApi.js';
 
 export const ACCOUNT_DELETION_REASONS = [
-  'I no longer use Victoria Rides',
+  'I no longer use VT Rides',
   'Found an alternative ride app',
   'Fares are too high',
   'Privacy or security concerns',

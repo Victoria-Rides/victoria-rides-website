@@ -10,6 +10,8 @@ import {
   Wallet,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import driversCabinImg from '../assets/pages/drivers-cabin.jpg';
+import driversHeroImg from '../assets/pages/drivers-hero.jpg';
 import { DRIVER_FEATURES } from '../data/platformFeatures';
 
 const KYC_DOCUMENTS = [
@@ -39,37 +41,61 @@ export default function Drivers({ vehicleCategories = [], onOpenDownload }) {
   return (
     <div className="bg-[#FBF9F8]">
       {/* Hero */}
-      <section className="bg-[#002106] text-white py-16 sm:py-24 border-b border-[#019934]/30">
+      <section className="bg-[#002106] text-white py-14 sm:py-20 border-b border-[#019934]/30">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl space-y-5">
-            <span className="inline-flex items-center gap-2 rounded-full bg-[#33CC33]/15 border border-[#33CC33]/30 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-[#8CFA92]">
-              <Car className="h-3.5 w-3.5" />
-              Victoria Rides Driver • Partner Portal
-            </span>
-            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
-              Drive your category. Keep full control of your payouts.
-            </h1>
-            <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
-              Partner with Victoria Travels Bus Company Nigeria Limited. Onboard
-              digitally through our structured KYC pipeline, go online on your
-              schedule, and withdraw earnings directly to your verified Nigerian
-              bank account.
-            </p>
-            <div className="flex flex-wrap gap-3.5 pt-2">
-              <button
-                type="button"
-                onClick={() => onOpenDownload('driver')}
-                className="rounded-2xl bg-[#33CC33] px-6 py-3.5 text-sm font-extrabold text-[#002106] hover:bg-[#8CFA92] transition-colors"
-              >
-                Download Driver App
-              </button>
-              <Link
-                to="/legal/driver-terms"
-                className="inline-flex items-center gap-2 rounded-2xl border border-white/20 px-5 py-3.5 text-sm font-bold text-white hover:bg-white/10 transition-colors"
-              >
-                Driver Partner Terms
-                <ArrowRight className="h-4 w-4" />
-              </Link>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div className="lg:col-span-7 space-y-5">
+              <span className="inline-flex items-center gap-2 rounded-full bg-[#33CC33]/15 border border-[#33CC33]/30 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-[#8CFA92]">
+                <Car className="h-3.5 w-3.5" />
+                VT Rides Driver • Partner Portal
+              </span>
+              <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+                Drive your category. Keep full control of your payouts.
+              </h1>
+              <p className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                Partner with Victoria Travels Bus Company Nigeria Limited. Onboard
+                digitally through our structured KYC pipeline, go online on your
+                schedule, and withdraw earnings directly to your verified Nigerian
+                bank account.
+              </p>
+              <div className="flex flex-wrap gap-3.5 pt-2">
+                <button
+                  type="button"
+                  onClick={() => onOpenDownload('driver')}
+                  className="rounded-2xl bg-[#33CC33] px-6 py-3.5 text-sm font-extrabold text-[#002106] hover:bg-[#8CFA92] transition-colors"
+                >
+                  Download Driver App
+                </button>
+                <Link
+                  to="/legal/driver-terms"
+                  className="inline-flex items-center gap-2 rounded-2xl border border-white/20 px-5 py-3.5 text-sm font-bold text-white hover:bg-white/10 transition-colors"
+                >
+                  Driver Partner Terms
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
+
+            <div className="lg:col-span-5">
+              <div className="relative overflow-hidden rounded-3xl border border-[#8CFA92]/25 bg-[#001704] shadow-emerald-glow aspect-[4/3]">
+                <img
+                  src={driversHeroImg}
+                  alt="Smiling Nigerian VT Rides Captain in emerald polo standing beside a clean white sedan"
+                  className="h-full w-full object-cover object-top"
+                />
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 bg-gradient-to-t from-[#002106]/80 via-transparent to-transparent"
+                />
+                <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3 rounded-2xl bg-[#002106]/85 backdrop-blur-md border border-white/15 px-4 py-2.5 text-xs">
+                  <span className="font-bold text-white">
+                    Verified Captains • Direct Naira Withdrawals
+                  </span>
+                  <span className="rounded-full bg-[#8CFA92] px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-[#002106]">
+                    VT Rides Driver
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -145,6 +171,27 @@ export default function Drivers({ vehicleCategories = [], onOpenDownload }) {
           </div>
 
           <div className="lg:col-span-5 space-y-6">
+            <div className="rounded-3xl bg-white border border-slate-200 overflow-hidden shadow-soft-card">
+              <div className="aspect-[16/9] w-full overflow-hidden bg-slate-100">
+                <img
+                  src={driversCabinImg}
+                  alt="Smiling VT Rides Captain behind the wheel with mounted dashboard phone ready for dispatch"
+                  loading="lazy"
+                  className="h-full w-full object-cover"
+                />
+              </div>
+              <div className="px-6 py-4 flex items-center justify-between gap-2">
+                <div>
+                  <div className="text-xs font-extrabold uppercase tracking-wider text-[#006B23]">
+                    Real-Time Dispatch Ready
+                  </div>
+                  <p className="text-xs text-slate-600 mt-0.5">
+                    Go Online when ready and track every stopover transparently.
+                  </p>
+                </div>
+              </div>
+            </div>
+
             <div className="rounded-3xl bg-white p-8 border border-slate-200">
               <div className="flex items-center gap-3 mb-4">
                 <Landmark className="h-6 w-6 text-[#019934]" />

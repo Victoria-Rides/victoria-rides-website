@@ -16,13 +16,13 @@ export default function Footer({ supportInfo, onOpenDownload }) {
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white p-1.5">
                 <img
                   src={tLogo}
-                  alt="Victoria Rides logo"
+                  alt="VT Rides logo"
                   className="h-full w-full object-contain"
                 />
               </div>
               <div>
                 <span className="block text-lg font-extrabold text-white leading-none">
-                  Victoria Rides
+                  VT Rides
                 </span>
                 <span className="text-[11px] font-semibold text-[#8CFA92]">
                   Victoria Travels Bus Company Nigeria Ltd.
@@ -72,7 +72,7 @@ export default function Footer({ supportInfo, onOpenDownload }) {
               </li>
               <li>
                 <Link to="/safety" className="hover:text-[#8CFA92] transition-colors">
-                  Victoria Shield™ Safety
+                  VT Rides Shield™ Safety
                 </Link>
               </li>
               <li>
@@ -190,11 +190,19 @@ export default function Footer({ supportInfo, onOpenDownload }) {
 
         <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <p>
-            © {year} Victoria Travels Bus Company Nigeria Limited. All rights
-            reserved.
+            © {year}{' '}
+            <a
+              href="https://victorialtravels.com.ng"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-slate-200 underline decoration-[#8CFA92]/60 underline-offset-4 hover:text-[#8CFA92] transition-colors"
+            >
+              Victoria Travels Bus Company Nigeria Limited
+            </a>
+            . All rights reserved.
           </p>
           <p>
-            Maps powered by Mapbox, OpenStreetMap, Geoapify &amp; Victoria
+            Maps powered by Mapbox, OpenStreetMap, Geoapify &amp; VT Rides
             Curated Gazetteer.
           </p>
         </div>

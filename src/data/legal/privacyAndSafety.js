@@ -12,7 +12,7 @@ export const PRIVACY_POLICY_DOC = {
       id: 'overview',
       heading: '1. Data Controller & Regulatory Alignment',
       paragraphs: [
-        'Victoria Travels Bus Company Nigeria Limited ("Victoria Rides", "we", "our") respects your privacy and processes personal data in compliance with the Nigeria Data Protection Act (NDPA 2023) / NDPR, Google Play User Data policies, Apple App Store privacy guidelines, and applicable international privacy principles (GDPR).',
+        'Victoria Travels Bus Company Nigeria Limited ("VT Rides", "we", "our") respects your privacy and processes personal data in compliance with the Nigeria Data Protection Act (NDPA 2023) / NDPR, Google Play User Data policies, Apple App Store privacy guidelines, and applicable international privacy principles (GDPR).',
       ],
     },
     {
@@ -31,11 +31,11 @@ export const PRIVACY_POLICY_DOC = {
       id: 'location-gps',
       heading: '3. Foreground & Background GPS Location Collection',
       paragraphs: [
-        'Accurate location data is essential to operate Victoria Rides reliably:',
+        'Accurate location data is essential to operate VT Rides reliably:',
       ],
       bullets: [
         'Rider App (`VT Rides`): Collects foreground precise and coarse GPS location (`ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`, `NSLocationWhenInUseUsageDescription`) only when the app is open to display nearby pickups, compute accurate route distances/fares, and monitor live active rides. Pickup addresses are resolved local-first against our cached Benue Gazetteer before querying Mapbox or Geoapify.',
-        'Driver App (`Victoria Rides Driver`): Collects foreground AND background GPS location (`ACCESS_BACKGROUND_LOCATION` and Android `FOREGROUND_SERVICE_LOCATION` with a visible persistent notification reading "Victoria Rides — Tracking your location") whenever a Captain is toggled Online or carrying out an active trip. Background location stops immediately when the Captain toggles Offline, logs out, or deletes their account.',
+        'Driver App (`VT Rides Driver`): Collects foreground AND background GPS location (`ACCESS_BACKGROUND_LOCATION` and Android `FOREGROUND_SERVICE_LOCATION` with a visible persistent notification reading "VT Rides — Tracking your location") whenever a Captain is toggled Online or carrying out an active trip. Background location stops immediately when the Captain toggles Offline, logs out, or deletes their account.',
       ],
     },
     {
@@ -77,13 +77,13 @@ export const SAFETY_GUIDELINES_DOC = {
   effectiveDate: 'December 1, 2026',
   lastUpdated: 'December 1, 2026',
   summary:
-    'Community standards under Victoria Shield™ for Riders, Captains, and Courier partners — covering respect, sobriety, vehicle roadworthiness, and zero tolerance.',
+    'Community standards under VT Rides Shield™ for Riders, Captains, and Courier partners — covering respect, sobriety, vehicle roadworthiness, and zero tolerance.',
   sections: [
     {
       id: 'mutual-respect',
       heading: '1. Mutual Respect & Anti-Discrimination',
       paragraphs: [
-        'Victoria Rides serves diverse communities across Nigeria. Riders, Captains, and delivery recipients must treat one another with dignity. Discrimination, verbal abuse, threats, unwelcome physical contact, or harassment based on gender, ethnicity, religion, disability, or background leads to immediate account termination.',
+        'VT Rides serves diverse communities across Nigeria. Riders, Captains, and delivery recipients must treat one another with dignity. Discrimination, verbal abuse, threats, unwelcome physical contact, or harassment based on gender, ethnicity, religion, disability, or background leads to immediate account termination.',
       ],
     },
     {
@@ -111,9 +111,9 @@ export const SAFETY_GUIDELINES_DOC = {
     },
     {
       id: 'emergency-escalation',
-      heading: '5. Emergency Reporting & Victoria Shield™',
+      heading: '5. Emergency Reporting & VT Rides Shield™',
       paragraphs: [
-        'In an active emergency, use the Emergency Contact button inside the Ride-in-Progress screen to dial Police (911), Army/Security (991), or local Victoria Rides Customer Care directly, or contact our 24/7 Support Line listed in the Support Hub.',
+        'In an active emergency, use the Emergency Contact button inside the Ride-in-Progress screen to dial Police (911), Army/Security (991), or local VT Rides Customer Care directly, or contact our 24/7 Support Line listed in the Support Hub.',
       ],
     },
   ],

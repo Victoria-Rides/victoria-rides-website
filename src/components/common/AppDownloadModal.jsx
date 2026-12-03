@@ -15,7 +15,7 @@ import StoreBadgeCTAs from './StoreBadgeCTAs';
 
 /**
  * Modal presenting Google Play & Apple App Store pre-launch status and CTA badges
- * for either the Rider App (VT Rides) or Driver App (Victoria Rides Driver).
+ * for either the Rider App (VT Rides) or Driver App (VT Rides Driver).
  */
 export default function AppDownloadModal({ isOpen, onClose, initialApp = 'rider' }) {
   const [selectedStore, setSelectedStore] = useState(null);
@@ -33,7 +33,7 @@ export default function AppDownloadModal({ isOpen, onClose, initialApp = 'rider'
   }, [isOpen, onClose]);
 
   const isDriver = initialApp === 'driver';
-  const appTitle = isDriver ? 'Victoria Rides Driver' : 'Victoria Rides (VT Rides)';
+  const appTitle = isDriver ? 'VT Rides Driver' : 'VT Rides';
 
   return (
     <AnimatePresence>
@@ -72,7 +72,7 @@ export default function AppDownloadModal({ isOpen, onClose, initialApp = 'rider'
               <div className="h-12 w-12 rounded-2xl bg-[#002106] p-2 flex items-center justify-center ring-2 ring-[#019934]/30">
                 <img
                   src={tLogo}
-                  alt="Victoria Rides logo"
+                  alt="VT Rides logo"
                   className="h-full w-full object-contain"
                 />
               </div>
@@ -99,7 +99,7 @@ export default function AppDownloadModal({ isOpen, onClose, initialApp = 'rider'
             <p className="text-sm text-slate-600 leading-relaxed mb-5">
               {isDriver
                 ? 'Complete your 5-document KYC verification on mobile, register your Standard, Premium, VVIP, Bike, or Delivery vehicle, and withdraw earnings straight to any Nigerian bank.'
-                : 'Request verified city rides in seconds, track your Captain live, add up to 2 stopovers, fund your Paystack wallet, and travel protected with Victoria Shield™.'}
+                : 'Request verified city rides in seconds, track your Captain live, add up to 2 stopovers, fund your Paystack wallet, and travel protected with VT Rides Shield™.'}
             </p>
 
             {/* Official Store Badge Image CTAs */}
@@ -122,7 +122,7 @@ export default function AppDownloadModal({ isOpen, onClose, initialApp = 'rider'
                           : 'Public Google Play & App Store rollout — Coming Soon'}
                     </p>
                     <p className="mt-0.5 text-slate-600">
-                      Both <strong>VT Rides</strong> and <strong>Victoria Rides Driver</strong>{' '}
+                      Both <strong>VT Rides</strong> and <strong>VT Rides Driver</strong>{' '}
                       are completing final store review before public download opens.
                       Interested in early Captain onboarding or launch updates?{' '}
                       <Link

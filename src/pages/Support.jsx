@@ -100,7 +100,7 @@ export default function Support({ supportInfo, loadingSupport }) {
           <div className="max-w-3xl space-y-4">
             <span className="inline-flex items-center gap-2 rounded-full bg-[#019934]/20 border border-[#33CC33]/30 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-[#8CFA92]">
               <HelpCircle className="h-3.5 w-3.5" />
-              Victoria Rides Support &amp; Contact Hub
+              VT Rides Support &amp; Contact Hub
             </span>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight">
               How can we assist you today?
@@ -108,14 +108,14 @@ export default function Support({ supportInfo, loadingSupport }) {
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
               Browse instant answers across Riders, Drivers, Wallet &amp;
               Paystack, Parcel Delivery, and Safety — or reach our live support
-              desks connected directly to the Victoria Rides backend.
+              desks connected directly to the VT Rides backend.
             </p>
           </div>
         </div>
       </section>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-16">
-        {/* 1. Live Backend-Connected Support Directory */}
+        {/* 1. Support Directory */}
         <section aria-labelledby="support-directory-heading" className="space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
             <div>
@@ -125,13 +125,6 @@ export default function Support({ supportInfo, loadingSupport }) {
               >
                 Official Support Channels &amp; Offices
               </h2>
-              <p className="text-sm text-slate-600 mt-1">
-                Dynamically loaded from{' '}
-                <code className="rounded bg-slate-200/70 px-1.5 py-0.5 text-xs font-mono">
-                  GET /api/v1/support
-                </code>{' '}
-                ({supportInfo.source === 'live' ? 'Live API Connected' : 'Synced Directory'})
-              </p>
             </div>
 
             {loadingSupport && (
@@ -425,7 +418,7 @@ export default function Support({ supportInfo, loadingSupport }) {
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
                       {submissionResult.mode === 'api'
-                        ? 'Your inquiry was delivered directly to the Victoria Rides support backend.'
+                        ? 'Your inquiry was delivered directly to the VT Rides support backend.'
                         : `Your inquiry (${submissionResult.referenceId}) is ready for one-tap delivery to ${submissionResult.targetEmail} or our WhatsApp Support Desk.`}
                     </p>
                   </div>

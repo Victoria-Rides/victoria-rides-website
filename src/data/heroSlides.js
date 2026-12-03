@@ -13,7 +13,7 @@ export const HERO_SLIDES = [
   {
     id: 'urban-fleet',
     src: slide1,
-    alt: 'Modern emerald and black Victoria Rides executive sedans cruising along a sunlit tree-lined Nigerian city avenue',
+    alt: 'Modern emerald and black VT Rides executive sedans cruising along a sunlit tree-lined Nigerian city avenue',
     pill: 'Standard · Premium · VVIP',
     captionTitle: 'Executive Urban Fleet',
     captionDetail:
@@ -23,7 +23,7 @@ export const HERO_SLIDES = [
   {
     id: 'captain-welcome',
     src: slide2,
-    alt: 'Smiling KYC-verified Victoria Rides Nigerian captain in crisp uniform opening a car door for a passenger',
+    alt: 'Smiling KYC-verified VT Rides Nigerian captain in crisp uniform opening a car door for a passenger',
     pill: 'KYC & ML-Verified Captains',
     captionTitle: 'Courteous Verified Captains',
     captionDetail:
@@ -53,7 +53,7 @@ export const HERO_SLIDES = [
   {
     id: 'express-courier',
     src: slide5,
-    alt: 'Victoria Rides delivery courier beside a white and emerald vehicle handing a sealed kraft parcel to a smiling shop owner in an urban commercial district',
+    alt: 'VT Rides delivery courier beside a white and emerald vehicle handing a sealed kraft parcel to a smiling shop owner in an urban commercial district',
     pill: 'Express Delivery Service',
     captionTitle: 'Door-to-Door Parcel Dispatch',
     captionDetail:

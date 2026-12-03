@@ -208,7 +208,7 @@ export default function DeleteAccount({ supportInfo }) {
               Account &amp; Data Deletion Portal
             </span>
             <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
-              Delete Your Victoria Rides Account
+              Delete Your VT Rides Account
             </h1>
             <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
               Connected directly to{' '}
@@ -216,7 +216,7 @@ export default function DeleteAccount({ supportInfo }) {
                 DELETE /api/v1/users/me
               </code>
               . Applies to both <strong>VT Rides (Rider)</strong> and{' '}
-              <strong>Victoria Rides Driver</strong> accounts.
+              <strong>VT Rides Driver</strong> accounts.
             </p>
           </div>
         </div>
@@ -248,7 +248,7 @@ export default function DeleteAccount({ supportInfo }) {
                   </h2>
                   <p className="text-sm text-slate-600 mt-1 leading-relaxed">
                     To protect against unauthorized deletion, authenticate with
-                    the email and password linked to your Victoria Rides
+                    the email and password linked to your VT Rides
                     account.
                   </p>
                 </div>
@@ -478,7 +478,7 @@ export default function DeleteAccount({ supportInfo }) {
                     Step 2 of 2 • Final Confirmation
                   </div>
                   <h2 className="text-xl font-extrabold text-slate-900 mt-1">
-                    Why are you leaving Victoria Rides? *
+                    Why are you leaving VT Rides? *
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-600 mt-1">
                     Selecting a departure reason is required by the backend
@@ -546,7 +546,7 @@ export default function DeleteAccount({ supportInfo }) {
                     rows={3}
                     value={feedback}
                     onChange={(e) => setFeedback(e.target.value)}
-                    placeholder="Share any feedback to help us improve Victoria Rides..."
+                    placeholder="Share any feedback to help us improve VT Rides..."
                     className="w-full rounded-xl border border-slate-200 bg-[#FBF9F8] px-4 py-3 text-sm text-slate-900 focus:border-[#019934] focus:bg-white focus:outline-none"
                   />
                 </div>
@@ -559,7 +559,7 @@ export default function DeleteAccount({ supportInfo }) {
                     className="mt-1 h-4 w-4 accent-red-600 shrink-0"
                   />
                   <span className="text-xs sm:text-sm font-medium text-red-900 leading-relaxed">
-                    I understand this permanently deletes my Victoria Rides
+                    I understand this permanently deletes my VT Rides
                     account, ride/KYC records, and access tokens. This action
                     cannot be undone.
                   </span>
@@ -597,7 +597,7 @@ export default function DeleteAccount({ supportInfo }) {
                   </h2>
                   <p className="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
                     {deletionResponse?.message ||
-                      'Your Victoria Rides account and all associated personal data have been permanently deleted.'}
+                      'Your VT Rides account and all associated personal data have been permanently deleted.'}
                   </p>
                 </div>
                 <div className="flex flex-wrap justify-center gap-3 pt-2">
@@ -652,7 +652,7 @@ export default function DeleteAccount({ supportInfo }) {
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
                 You can also delete your account directly from your phone inside{' '}
                 <strong>Profile → Settings → Delete Account</strong> in both VT
-                Rides &amp; Victoria Rides Driver.
+                Rides &amp; VT Rides Driver.
               </p>
               <div className="pt-1 flex flex-col gap-2">
                 <a

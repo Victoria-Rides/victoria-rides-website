@@ -21,7 +21,7 @@ export default function SafetyHighlight({ supportInfo }) {
           <div className="lg:col-span-5 space-y-5">
             <span className="inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-[#8CFA92]">
               <ShieldCheck className="h-3.5 w-3.5 text-[#33CC33]" />
-              Victoria Shield™ Architecture
+              VT Rides Shield™ Architecture
             </span>
 
             <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
