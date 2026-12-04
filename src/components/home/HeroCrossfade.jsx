@@ -10,7 +10,10 @@ import {
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { HERO_SLIDES } from '../../data/heroSlides';
+import PhoneFrame from '../common/PhoneFrame';
 import StoreBadgeCTAs from '../common/StoreBadgeCTAs';
+import driverScreen1 from '../../../assets/images/driver-1.jpeg';
+import riderScreen2 from '../../../assets/images/rider-2.jpeg';
 
 const SLIDE_INTERVAL_MS = 5500;
 
@@ -81,8 +84,8 @@ export default function HeroCrossfade({ onOpenDownload }) {
       />
 
       {/* Foreground Hero Content */}
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 xl:col-span-7 space-y-6">
             {/* Dynamic Slide Theme Pill */}
             <AnimatePresence mode="wait">
@@ -148,73 +151,112 @@ export default function HeroCrossfade({ onOpenDownload }) {
             </div>
           </div>
 
-          {/* Live Slide Contextual Card + Controls */}
-          <div className="lg:col-span-5 flex flex-col items-start lg:items-end justify-end space-y-4">
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={activeSlide.id}
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -10 }}
-                transition={{ duration: 0.45 }}
-                className="w-full max-w-sm rounded-2xl border border-white/15 bg-slate-950/75 backdrop-blur-md p-5 text-white shadow-2xl"
-              >
-                <div className="flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#8CFA92] mb-1.5">
-                  <span className="inline-flex items-center gap-1.5">
-                    <MapPin className="h-3.5 w-3.5 text-[#33CC33]" />
-                    Feature Spotlight
-                  </span>
-                  <span className="text-slate-400">
-                    0{index + 1} / 0{HERO_SLIDES.length}
+          {/* Superimposed Phone Apps + Live Slide Contextual Card & Controls */}
+          <div className="lg:col-span-5 flex flex-col items-center lg:items-end justify-end gap-6">
+            {/* Dual Overlapping Phone Mockups Superimposed Over Hero Slideshow */}
+            <div className="relative flex items-center justify-center pt-1 pb-2">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -inset-4 rounded-full bg-[#33CC33]/25 blur-3xl"
+              />
+              <div className="relative flex items-end justify-center">
+                <div className="relative z-20 -mr-7 sm:-mr-8 transform -rotate-6 translate-y-2 transition-transform duration-300 hover:rotate-0 hover:z-30">
+                  <PhoneFrame
+                    size="hero"
+                    eager
+                    src={riderScreen2}
+                    alt="VT Rides Rider mobile app showing live driver arrival screen"
+                    screenBg="bg-slate-900"
+                    onClick={() => onOpenDownload('rider')}
+                  />
+                  <span className="pointer-events-none absolute -bottom-2.5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#002106]/95 border border-[#8CFA92]/40 px-2.5 py-0.5 text-[10px] font-extrabold text-[#8CFA92] shadow-lg">
+                    VT Rides App
                   </span>
                 </div>
-                <h2 className="text-base font-extrabold text-white">
-                  {activeSlide.captionTitle}
-                </h2>
-                <p className="text-xs text-slate-300 mt-1 leading-relaxed">
-                  {activeSlide.captionDetail}
-                </p>
-              </motion.div>
-            </AnimatePresence>
 
-            {/* Manual Slide Controls & Subtle Progress Indicators */}
-            <div className="flex items-center gap-3">
-              <div className="flex items-center gap-2 rounded-full bg-slate-950/70 backdrop-blur-md border border-white/10 px-3 py-2">
-                {HERO_SLIDES.map((s, i) => {
-                  const isActive = i === index;
-                  return (
-                    <button
-                      key={s.id}
-                      type="button"
-                      onClick={() => setIndex(i)}
-                      aria-label={`View slide ${i + 1}: ${s.captionTitle}`}
-                      className={`h-2 rounded-full transition-all duration-300 ${
-                        isActive
-                          ? 'w-8 bg-[#33CC33]'
-                          : 'w-2 bg-white/35 hover:bg-white/60'
-                      }`}
-                    />
-                  );
-                })}
+                <div className="relative z-10 transform rotate-6 -translate-y-2 transition-transform duration-300 hover:rotate-0 hover:z-30">
+                  <PhoneFrame
+                    size="hero"
+                    eager
+                    src={driverScreen1}
+                    alt="VT Rides Driver mobile app splash screen"
+                    screenBg="bg-[#002106]"
+                    onClick={() => onOpenDownload('driver')}
+                  />
+                  <span className="pointer-events-none absolute -bottom-2.5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-slate-950/95 border border-white/25 px-2.5 py-0.5 text-[10px] font-extrabold text-white shadow-lg">
+                    Driver App
+                  </span>
+                </div>
               </div>
+            </div>
 
-              <div className="flex items-center gap-1.5">
-                <button
-                  type="button"
-                  onClick={handlePrev}
-                  aria-label="Previous hero slide"
-                  className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-slate-950/70 text-white hover:bg-[#019934] hover:border-[#019934] transition-colors"
+            <div className="w-full max-w-sm flex flex-col items-center lg:items-end space-y-3.5">
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={activeSlide.id}
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -10 }}
+                  transition={{ duration: 0.45 }}
+                  className="w-full rounded-2xl border border-white/15 bg-slate-950/75 backdrop-blur-md p-4 sm:p-5 text-white shadow-2xl"
                 >
-                  <ChevronLeft className="h-4 w-4" />
-                </button>
-                <button
-                  type="button"
-                  onClick={handleNext}
-                  aria-label="Next hero slide"
-                  className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-slate-950/70 text-white hover:bg-[#019934] hover:border-[#019934] transition-colors"
-                >
-                  <ChevronRight className="h-4 w-4" />
-                </button>
+                  <div className="flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#8CFA92] mb-1.5">
+                    <span className="inline-flex items-center gap-1.5">
+                      <MapPin className="h-3.5 w-3.5 text-[#33CC33]" />
+                      Feature Spotlight
+                    </span>
+                    <span className="text-slate-400">
+                      0{index + 1} / 0{HERO_SLIDES.length}
+                    </span>
+                  </div>
+                  <h2 className="text-base font-extrabold text-white">
+                    {activeSlide.captionTitle}
+                  </h2>
+                  <p className="text-xs text-slate-300 mt-1 leading-relaxed">
+                    {activeSlide.captionDetail}
+                  </p>
+                </motion.div>
+              </AnimatePresence>
+
+              {/* Manual Slide Controls & Subtle Progress Indicators */}
+              <div className="flex items-center gap-3">
+                <div className="flex items-center gap-2 rounded-full bg-slate-950/70 backdrop-blur-md border border-white/10 px-3 py-2">
+                  {HERO_SLIDES.map((s, i) => {
+                    const isActive = i === index;
+                    return (
+                      <button
+                        key={s.id}
+                        type="button"
+                        onClick={() => setIndex(i)}
+                        aria-label={`View slide ${i + 1}: ${s.captionTitle}`}
+                        className={`h-2 rounded-full transition-all duration-300 ${
+                          isActive
+                            ? 'w-8 bg-[#33CC33]'
+                            : 'w-2 bg-white/35 hover:bg-white/60'
+                        }`}
+                      />
+                    );
+                  })}
+                </div>
+
+                <div className="flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={handlePrev}
+                    aria-label="Previous hero slide"
+                    className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-slate-950/70 text-white hover:bg-[#019934] hover:border-[#019934] transition-colors"
+                  >
+                    <ChevronLeft className="h-4 w-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={handleNext}
+                    aria-label="Next hero slide"
+                    className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-slate-950/70 text-white hover:bg-[#019934] hover:border-[#019934] transition-colors"
+                  >
+                    <ChevronRight className="h-4 w-4" />
+                  </button>
+                </div>
               </div>
             </div>
           </div>

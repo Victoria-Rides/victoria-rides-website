@@ -9,51 +9,81 @@ export default function PhoneFrame({
   subtitle,
   className = '',
   screenBg = 'bg-[#002106]',
+  size = 'md',
+  eager = false,
+  onClick,
 }) {
+  const isHero = size === 'hero';
+  const shellWidth = isHero
+    ? 'w-[140px] sm:w-[164px] xl:w-[182px]'
+    : 'w-full max-w-[235px] sm:max-w-[252px]';
+  const shellShape = isHero
+    ? 'rounded-[1.9rem] p-[6px] shadow-[0_24px_55px_-12px_rgba(0,0,0,0.75)]'
+    : 'rounded-[2.6rem] p-[9px] shadow-[0_28px_65px_-14px_rgba(0,0,0,0.65)]';
+  const viewportShape = isHero ? 'rounded-[1.5rem]' : 'rounded-[2.05rem]';
+  const notchShape = isHero ? 'top-2 w-14 h-3 px-2' : 'top-2.5 w-20 h-4 px-2.5 py-1';
+  const homeBarShape = isHero ? 'bottom-1 h-[3px] w-14' : 'bottom-1.5 h-1 w-20';
+
+  const frameContent = (
+    <div
+      className={`relative ${shellWidth} ${shellShape} bg-[#0B1215] ring-1 ring-white/25 transition-transform duration-300`}
+    >
+      {/* Subtle Metallic Side Buttons */}
+      <div
+        aria-hidden="true"
+        className={`absolute -left-[3px] ${isHero ? 'top-14 h-6' : 'top-20 h-9'} w-[3px] rounded-l-sm bg-slate-600/80`}
+      />
+      <div
+        aria-hidden="true"
+        className={`absolute -left-[3px] ${isHero ? 'top-[5.5rem] h-6' : 'top-32 h-9'} w-[3px] rounded-l-sm bg-slate-600/80`}
+      />
+      <div
+        aria-hidden="true"
+        className={`absolute -right-[3px] ${isHero ? 'top-16 h-8' : 'top-24 h-12'} w-[3px] rounded-r-sm bg-slate-600/80`}
+      />
+
+      {/* Inner Display Viewport */}
+      <div
+        className={`relative overflow-hidden ${viewportShape} ${screenBg} aspect-[9/19.1] ring-1 ring-black/60`}
+      >
+        {/* Dynamic Island / Speaker Notch */}
+        <div
+          aria-hidden="true"
+          className={`pointer-events-none absolute left-1/2 z-20 flex -translate-x-1/2 items-center justify-end gap-1.5 rounded-full bg-black/90 ring-1 ring-white/15 ${notchShape}`}
+        >
+          <span className="h-1.5 w-1.5 rounded-full bg-slate-700" />
+        </div>
+
+        <img
+          src={src}
+          alt={alt}
+          loading={eager ? 'eager' : 'lazy'}
+          className="h-full w-full object-cover object-center select-none"
+        />
+
+        {/* Bottom Home Indicator Pill */}
+        <div
+          aria-hidden="true"
+          className={`pointer-events-none absolute left-1/2 z-20 -translate-x-1/2 rounded-full bg-white/40 ${homeBarShape}`}
+        />
+      </div>
+    </div>
+  );
+
   return (
     <div className={`flex flex-col items-center ${className}`}>
-      {/* Phone Outer Hardware Shell */}
-      <div className="relative w-full max-w-[235px] sm:max-w-[252px] rounded-[2.6rem] bg-[#0B1215] p-[9px] shadow-[0_28px_65px_-14px_rgba(0,0,0,0.65)] ring-1 ring-white/25">
-        {/* Subtle Metallic Side Buttons */}
-        <div
-          aria-hidden="true"
-          className="absolute -left-[3px] top-20 h-9 w-[3px] rounded-l-sm bg-slate-600/80"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute -left-[3px] top-32 h-9 w-[3px] rounded-l-sm bg-slate-600/80"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute -right-[3px] top-24 h-12 w-[3px] rounded-r-sm bg-slate-600/80"
-        />
-
-        {/* Inner Display Viewport */}
-        <div
-          className={`relative overflow-hidden rounded-[2.05rem] ${screenBg} aspect-[9/19.1] ring-1 ring-black/60`}
+      {onClick ? (
+        <button
+          type="button"
+          onClick={onClick}
+          aria-label={alt}
+          className="group focus:outline-none focus:ring-2 focus:ring-[#8CFA92] rounded-[1.9rem] text-left cursor-pointer"
         >
-          {/* Dynamic Island / Speaker Notch */}
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute left-1/2 top-2.5 z-20 flex -translate-x-1/2 items-center justify-end gap-1.5 rounded-full bg-black/90 px-2.5 py-1 ring-1 ring-white/15 w-20 h-4"
-          >
-            <span className="h-1.5 w-1.5 rounded-full bg-slate-700" />
-          </div>
-
-          <img
-            src={src}
-            alt={alt}
-            loading="lazy"
-            className="h-full w-full object-cover object-center select-none"
-          />
-
-          {/* Bottom Home Indicator Pill */}
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute bottom-1.5 left-1/2 z-20 h-1 w-20 -translate-x-1/2 rounded-full bg-white/40"
-          />
-        </div>
-      </div>
+          {frameContent}
+        </button>
+      ) : (
+        frameContent
+      )}
 
       {/* Caption Card Beneath Phone */}
       {(badge || title || subtitle) && (
