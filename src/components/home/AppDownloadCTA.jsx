@@ -1,8 +1,10 @@
 import { ArrowRight, CheckCircle2, Clock, ShieldCheck, Smartphone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import PhoneFrame from '../common/PhoneFrame';
+import TabletFrame from '../common/TabletFrame';
 import StoreBadgeCTAs from '../common/StoreBadgeCTAs';
 import driverScreen1 from '../../../assets/images/driver-1.jpeg';
+import driverScreen4 from '../../../assets/images/driver 4.jpeg';
 import riderScreen2 from '../../../assets/images/rider-2.jpeg';
 
 export default function AppDownloadCTA({ onOpenDownload }) {
@@ -23,9 +25,9 @@ export default function AppDownloadCTA({ onOpenDownload }) {
             className="pointer-events-none absolute -bottom-28 left-1/3 h-80 w-80 rounded-full bg-[#8CFA92]/10 blur-3xl"
           />
 
-          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
             {/* Left Column: Play Store & App Store Launch Narrative + CTAs */}
-            <div className="lg:col-span-6 space-y-6">
+            <div className="lg:col-span-5 space-y-6">
               <div className="inline-flex flex-wrap items-center gap-2 rounded-full bg-white/10 border border-[#8CFA92]/30 px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider text-[#8CFA92]">
                 <Smartphone className="h-3.5 w-3.5" />
                 <span>Google Play &amp; App Store</span>
@@ -124,35 +126,88 @@ export default function AppDownloadCTA({ onOpenDownload }) {
               </div>
             </div>
 
-            {/* Right Column: Dual Phone-Framed App Screens (Rider & Driver) */}
-            <div className="lg:col-span-6 relative">
+            {/* Right Column: Three-Device Showcase (2 Phones + Driver Splash Tablet) */}
+            <div className="lg:col-span-7 relative">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute inset-6 rounded-full bg-[#33CC33]/25 blur-3xl"
               />
-              <div className="relative z-10 grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-6 items-start justify-items-center">
-                <PhoneFrame
-                  src={riderScreen2}
-                  alt="VT Rides Rider mobile app screen showing live driver arrival and full trip tracking in Makurdi"
-                  badge="VT Rides · Rider App"
-                  title="Live Driver Arrival"
-                  subtitle="Upfront Naira fares, live Captain tracking & VT Rides Shield™."
-                  screenBg="bg-slate-900"
-                  className="sm:-rotate-2 sm:-translate-y-2 transition-transform duration-300 hover:rotate-0"
-                />
 
-                <PhoneFrame
-                  src={driverScreen1}
-                  alt="VT Rides Driver mobile app launch screen"
-                  badge="VT Rides · Driver App"
-                  title="Built for Captains"
-                  subtitle="5-document KYC onboarding, dispatch alerts & direct bank payouts."
-                  screenBg="bg-[#002106]"
-                  className="sm:rotate-2 sm:translate-y-6 transition-transform duration-300 hover:rotate-0"
-                />
+              {/* Three-Device Visual Stage */}
+              <div className="relative z-10 flex flex-col sm:flex-row items-center sm:items-end justify-center gap-6 sm:gap-0 pt-4 pb-2">
+                {/* Towering Tablet Centerpiece (stacked above phones on mobile, centered between phones on sm+) */}
+                <div className="order-1 sm:order-2 relative z-10 sm:-translate-y-4 transition-transform duration-300 hover:z-30 hover:scale-[1.02]">
+                  <TabletFrame
+                    src={driverScreen4}
+                    alt="VT Rides Driver dashboard screen showcased on a tablet frame"
+                    onClick={() => onOpenDownload('driver')}
+                  />
+                </div>
+
+                {/* Smaller Flanking Android Phones (side-by-side below on <sm, flanking tablet on sm+) */}
+                <div className="order-2 sm:order-1 flex items-end justify-center gap-4 sm:contents">
+                  <div className="sm:order-1 relative z-20 sm:-mr-9 lg:-mr-11 sm:-rotate-3 sm:translate-y-4 transition-transform duration-300 hover:rotate-0 hover:z-30">
+                    <PhoneFrame
+                      size="compact"
+                      src={riderScreen2}
+                      alt="VT Rides Rider mobile app screen showing live driver arrival and full trip tracking in Makurdi"
+                      screenBg="bg-slate-900"
+                      onClick={() => onOpenDownload('rider')}
+                    />
+                  </div>
+
+                  <div className="sm:order-3 relative z-20 sm:-ml-9 lg:-ml-11 sm:rotate-3 sm:translate-y-4 transition-transform duration-300 hover:rotate-0 hover:z-30">
+                    <PhoneFrame
+                      size="compact"
+                      src={driverScreen1}
+                      alt="VT Rides Driver mobile app splash screen"
+                      screenBg="bg-[#002106]"
+                      onClick={() => onOpenDownload('driver')}
+                    />
+                  </div>
+                </div>
               </div>
 
-              <div className="relative z-10 mt-8 flex items-center justify-center gap-2 text-xs text-emerald-100/80">
+              {/* Three Device Highlights */}
+              <div className="relative z-10 mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
+                <div className="rounded-2xl bg-black/25 border border-white/10 px-3.5 py-3">
+                  <span className="inline-block rounded-full bg-white/15 border border-white/15 px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-[#8CFA92]">
+                    VT Rides · Rider
+                  </span>
+                  <h3 className="mt-1.5 text-xs sm:text-sm font-extrabold text-white">
+                    Live Driver Arrival
+                  </h3>
+                  <p className="mt-0.5 text-[11px] text-emerald-100/80 leading-snug">
+                    Upfront Naira fares, live tracking &amp; VT Rides Shield™.
+                  </p>
+                </div>
+
+                <div className="rounded-2xl bg-black/25 border border-white/10 px-3.5 py-3">
+                  <span className="inline-block rounded-full bg-white/15 border border-white/15 px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-[#8CFA92]">
+                    Tablet · Driver App
+                  </span>
+                  <h3 className="mt-1.5 text-xs sm:text-sm font-extrabold text-white">
+                    Captain Dashboard
+                  </h3>
+                  <p className="mt-0.5 text-[11px] text-emerald-100/80 leading-snug">
+                    One-tap Go Online dispatch, live Makurdi map &amp; earnings tracker.
+                  </p>
+                </div>
+
+                <div className="rounded-2xl bg-black/25 border border-white/10 px-3.5 py-3">
+                  <span className="inline-block rounded-full bg-white/15 border border-white/15 px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-[#8CFA92]">
+                    VT Rides · Driver
+                  </span>
+                  <h3 className="mt-1.5 text-xs sm:text-sm font-extrabold text-white">
+                    Driver App Splash
+                  </h3>
+                  <p className="mt-0.5 text-[11px] text-emerald-100/80 leading-snug">
+                    5-document KYC onboarding, dispatch alerts &amp; direct payouts.
+                  </p>
+                </div>
+              </div>
+
+              <div className="relative z-10 mt-5 flex items-center justify-center gap-2 text-xs text-emerald-100/80">
                 <ShieldCheck className="h-4 w-4 text-[#8CFA92] shrink-0" />
                 <span>Actual in-development mobile screens · Public store launch arriving soon</span>
               </div>

@@ -145,6 +145,7 @@ test('All 5 hero visual assets, 6 Rider feature images, and brand logos exist on
     'apple.png',
     'google-play.png',
     'driver-1.jpeg',
+    'driver 4.jpeg',
     'rider-2.jpeg',
   ];
   for (const img of appAssetImages) {
@@ -194,6 +195,24 @@ test('Support page removes API loader banner and human-readable src copy uses VT
     !supportSource.includes('Dynamically loaded from'),
     'Expected Dynamically loaded from API text to be removed from Support.jsx'
   );
+});
+
+test('Mobile App section displays 3 device frames with Tablet towering over 2 Phones and splash on right phone', () => {
+  const ctaSource = fs.readFileSync(
+    path.resolve('src/components/home/AppDownloadCTA.jsx'),
+    'utf8'
+  );
+  const phoneMatches = ctaSource.match(/<PhoneFrame\b/g) || [];
+  const tabletMatches = ctaSource.match(/<TabletFrame\b/g) || [];
+  assert.equal(phoneMatches.length, 2, 'Expected 2 PhoneFrame instances');
+  assert.equal(tabletMatches.length, 1, 'Expected 1 TabletFrame instance');
+  assert.ok(
+    fs.existsSync(path.resolve('src/components/common/TabletFrame.jsx')),
+    'Expected TabletFrame.jsx component to exist'
+  );
+  assert.ok(ctaSource.includes('size="compact"'));
+  assert.ok(ctaSource.includes('src={driverScreen4}'));
+  assert.ok(ctaSource.includes('src={driverScreen1}'));
 });
 
 test('Account deletion client validates reason and active bearer session before DELETE', async () => {
